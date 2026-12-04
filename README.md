@@ -1,3 +1,4 @@
+<img width="848" height="512" alt="rpitx" src="https://github.com/user-attachments/assets/f24c0c4b-9a85-4c10-a4d3-97d532eb14ea" />
 ![rpitx-ui-logo](/doc/rpitx-ui-logo.png)
 ## About rpitx-ui
 [rpitx] is a general radio frequency SDR transmitter for Raspberry Pi which can work on frequencies from **5 kHz** up to **1500 MHz**. 
